@@ -1,0 +1,14 @@
+C:\Code\MyFirstProject\MyFirstProject\bin\Debug\MyFirstProject.exe.config
+C:\Code\MyFirstProject\MyFirstProject\bin\Debug\MyFirstProject.exe
+C:\Code\MyFirstProject\MyFirstProject\bin\Debug\MyFirstProject.pdb
+C:\Code\MyFirstProject\MyFirstProject\obj\Debug\MyFirstProject.csproj.AssemblyReference.cache
+C:\Code\MyFirstProject\MyFirstProject\obj\Debug\MyFirstProject.csproj.CoreCompileInputs.cache
+C:\Code\MyFirstProject\MyFirstProject\obj\Debug\MyFirstProject.exe
+C:\Code\MyFirstProject\MyFirstProject\obj\Debug\MyFirstProject.pdb
+C:\Users\user\OneDrive\C# projects\MyFirstProject\MyFirstProject\bin\Debug\MyFirstProject.exe.config
+C:\Users\user\OneDrive\C# projects\MyFirstProject\MyFirstProject\bin\Debug\MyFirstProject.exe
+C:\Users\user\OneDrive\C# projects\MyFirstProject\MyFirstProject\bin\Debug\MyFirstProject.pdb
+C:\Users\user\OneDrive\C# projects\MyFirstProject\MyFirstProject\obj\Debug\MyFirstProject.csproj.AssemblyReference.cache
+C:\Users\user\OneDrive\C# projects\MyFirstProject\MyFirstProject\obj\Debug\MyFirstProject.csproj.CoreCompileInputs.cache
+C:\Users\user\OneDrive\C# projects\MyFirstProject\MyFirstProject\obj\Debug\MyFirstProject.exe
+C:\Users\user\OneDrive\C# projects\MyFirstProject\MyFirstProject\obj\Debug\MyFirstProject.pdb
